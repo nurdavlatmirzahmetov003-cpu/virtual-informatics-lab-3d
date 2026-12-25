@@ -210,3 +210,6 @@ node scripts/perf-measure.mjs http://localhost:4173 > result.json
 node scripts/perf-summary.mjs result.json
 ```
 Опциялар: `--quality=low|medium|high|ultra`, `--mobile`, `--throttle=20` (Мбит/с), `--pages=/,/studio`, `--shots=dir`, `--profile`, `--fail=<файл>`, `--no-webgl`, `--lose-context`. Production бетінде `?debug` → `window.__vil3d` өлшеу ілгектері.
+
+## Лицензия
+BitLab-тың өз коды [MIT лицензиясымен](LICENSE) таратылады. Үшінші тарап модельдері, текстуралары мен суреттері өз лицензияларын сақтайды: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
